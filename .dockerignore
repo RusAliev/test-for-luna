@@ -1,0 +1,14 @@
+node_modules
+.nuxt
+.data
+.nitro
+.cache
+dist
+.git
+.gitignore
+README.md
+.env
+.env.local
+*.log
+# Don't ignore .output - we need it for production build
+!.output
